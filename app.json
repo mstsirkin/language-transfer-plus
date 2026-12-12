@@ -2,7 +2,7 @@
   "expo": {
     "name": "Language Transfer",
     "slug": "language-transfer",
-    "version": "2.4.9",
+    "version": "2.5.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "languagetransfer",
@@ -21,7 +21,7 @@
       "bundleIdentifier": "org.languagetransfer"
     },
     "android": {
-      "versionCode": 27,
+      "versionCode": 28,
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",

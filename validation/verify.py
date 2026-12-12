@@ -22,6 +22,8 @@ def local_verdict(d,labels,profiles,s,p,k,embed):
     a,b=score(x),score(y) # positive = teacher, negative = student
     def result(value,reason):return value,reason,a,b
     gap=y[0]-x[1]
+    if b is not None and b > 0 and not any(u <= s*16 < min(v,horizon) and min(v,horizon)-u >= 1600 for u,v in d.q):
+        return result(None,"teacher after short gap")
     # If both sides sound like the student, verify the earlier context too.
     # A clipped one-word teacher interjection is not reliable negative evidence.
     if a is not None and a<0 and b is not None and b<-.20 and x[1]-x[0]>=6400:

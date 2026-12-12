@@ -219,7 +219,7 @@ index 0000000..003fbd3
 +
 +    private fun cacheFile(source: Uri, ffmpeg: Boolean): File {
 +        val local = if (source.scheme == "file") source.path?.let { File(it) } else null
-+        val version = if (ffmpeg) "ort-incremental-ffmpeg-v1" else "ort-incremental-android-v1"
++        val version = if (ffmpeg) "ort-incremental-ffmpeg-v2" else "ort-incremental-android-v2"
 +        val identity = "$version|$source|" + (local?.let { "${it.length()}:${it.lastModified()}" } ?: "")
 +        val key = java.security.MessageDigest.getInstance("SHA-256")
 +            .digest(identity.toByteArray()).joinToString("") { "%02x".format(it) }
@@ -541,7 +541,7 @@ new file mode 100644
 index 0000000..dff8b2a
 --- /dev/null
 +++ b/node_modules/react-native-track-player/android/src/main/java/com/doublesymmetry/trackplayer/service/SpeakerPauseDetector.kt
-@@ -0,0 +1,358 @@
+@@ -0,0 +1,360 @@
 +package com.doublesymmetry.trackplayer.service
 +
 +import ai.onnxruntime.OnnxTensor
@@ -736,6 +736,8 @@ index 0000000..dff8b2a
 +        val before = score(lo,left)
 +        val after = score(right,hi)
 +        val gap = right-left
++        // Without 100 ms of quiet, reject a turn if the next voice favors the teacher.
++        if (silence == null && after != null && after > 0f) return null
 +        if (before != null && before < 0 && after != null && after < -.20f &&
 +            left-lo >= 6400 && (score(max(0,left-24000),left) ?: 0f) < -.15f) return null
 +        if (after != null && after > .20f && gap < 8000) return null
