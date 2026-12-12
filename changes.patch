@@ -1,0 +1,975 @@
+diff --git a/native/ltff/COPYING.LGPLv2.1 b/native/ltff/COPYING.LGPLv2.1
+new file mode 100644
+index 0000000..58af0d3
+--- /dev/null
++++ b/native/ltff/COPYING.LGPLv2.1
+@@ -0,0 +1,502 @@
++                  GNU LESSER GENERAL PUBLIC LICENSE
++                       Version 2.1, February 1999
++
++ Copyright (C) 1991, 1999 Free Software Foundation, Inc.
++ 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
++ Everyone is permitted to copy and distribute verbatim copies
++ of this license document, but changing it is not allowed.
++
++[This is the first released version of the Lesser GPL.  It also counts
++ as the successor of the GNU Library Public License, version 2, hence
++ the version number 2.1.]
++
++                            Preamble
++
++  The licenses for most software are designed to take away your
++freedom to share and change it.  By contrast, the GNU General Public
++Licenses are intended to guarantee your freedom to share and change
++free software--to make sure the software is free for all its users.
++
++  This license, the Lesser General Public License, applies to some
++specially designated software packages--typically libraries--of the
++Free Software Foundation and other authors who decide to use it.  You
++can use it too, but we suggest you first think carefully about whether
++this license or the ordinary General Public License is the better
++strategy to use in any particular case, based on the explanations below.
++
++  When we speak of free software, we are referring to freedom of use,
++not price.  Our General Public Licenses are designed to make sure that
++you have the freedom to distribute copies of free software (and charge
++for this service if you wish); that you receive source code or can get
++it if you want it; that you can change the software and use pieces of
++it in new free programs; and that you are informed that you can do
++these things.
++
++  To protect your rights, we need to make restrictions that forbid
++distributors to deny you these rights or to ask you to surrender these
++rights.  These restrictions translate to certain responsibilities for
++you if you distribute copies of the library or if you modify it.
++
++  For example, if you distribute copies of the library, whether gratis
++or for a fee, you must give the recipients all the rights that we gave
++you.  You must make sure that they, too, receive or can get the source
++code.  If you link other code with the library, you must provide
++complete object files to the recipients, so that they can relink them
++with the library after making changes to the library and recompiling
++it.  And you must show them these terms so they know their rights.
++
++  We protect your rights with a two-step method: (1) we copyright the
++library, and (2) we offer you this license, which gives you legal
++permission to copy, distribute and/or modify the library.
++
++  To protect each distributor, we want to make it very clear that
++there is no warranty for the free library.  Also, if the library is
++modified by someone else and passed on, the recipients should know
++that what they have is not the original version, so that the original
++author's reputation will not be affected by problems that might be
++introduced by others.
++
++  Finally, software patents pose a constant threat to the existence of
++any free program.  We wish to make sure that a company cannot
++effectively restrict the users of a free program by obtaining a
++restrictive license from a patent holder.  Therefore, we insist that
++any patent license obtained for a version of the library must be
++consistent with the full freedom of use specified in this license.
++
++  Most GNU software, including some libraries, is covered by the
++ordinary GNU General Public License.  This license, the GNU Lesser
++General Public License, applies to certain designated libraries, and
++is quite different from the ordinary General Public License.  We use
++this license for certain libraries in order to permit linking those
++libraries into non-free programs.
++
++  When a program is linked with a library, whether statically or using
++a shared library, the combination of the two is legally speaking a
++combined work, a derivative of the original library.  The ordinary
++General Public License therefore permits such linking only if the
++entire combination fits its criteria of freedom.  The Lesser General
++Public License permits more lax criteria for linking other code with
++the library.
++
++  We call this license the "Lesser" General Public License because it
++does Less to protect the user's freedom than the ordinary General
++Public License.  It also provides other free software developers Less
++of an advantage over competing non-free programs.  These disadvantages
++are the reason we use the ordinary General Public License for many
++libraries.  However, the Lesser license provides advantages in certain
++special circumstances.
++
++  For example, on rare occasions, there may be a special need to
++encourage the widest possible use of a certain library, so that it becomes
++a de-facto standard.  To achieve this, non-free programs must be
++allowed to use the library.  A more frequent case is that a free
++library does the same job as widely used non-free libraries.  In this
++case, there is little to gain by limiting the free library to free
++software only, so we use the Lesser General Public License.
++
++  In other cases, permission to use a particular library in non-free
++programs enables a greater number of people to use a large body of
++free software.  For example, permission to use the GNU C Library in
++non-free programs enables many more people to use the whole GNU
++operating system, as well as its variant, the GNU/Linux operating
++system.
++
++  Although the Lesser General Public License is Less protective of the
++users' freedom, it does ensure that the user of a program that is
++linked with the Library has the freedom and the wherewithal to run
++that program using a modified version of the Library.
++
++  The precise terms and conditions for copying, distribution and
++modification follow.  Pay close attention to the difference between a
++"work based on the library" and a "work that uses the library".  The
++former contains code derived from the library, whereas the latter must
++be combined with the library in order to run.
++
++                  GNU LESSER GENERAL PUBLIC LICENSE
++   TERMS AND CONDITIONS FOR COPYING, DISTRIBUTION AND MODIFICATION
++
++  0. This License Agreement applies to any software library or other
++program which contains a notice placed by the copyright holder or
++other authorized party saying it may be distributed under the terms of
++this Lesser General Public License (also called "this License").
++Each licensee is addressed as "you".
++
++  A "library" means a collection of software functions and/or data
++prepared so as to be conveniently linked with application programs
++(which use some of those functions and data) to form executables.
++
++  The "Library", below, refers to any such software library or work
++which has been distributed under these terms.  A "work based on the
++Library" means either the Library or any derivative work under
++copyright law: that is to say, a work containing the Library or a
++portion of it, either verbatim or with modifications and/or translated
++straightforwardly into another language.  (Hereinafter, translation is
++included without limitation in the term "modification".)
++
++  "Source code" for a work means the preferred form of the work for
++making modifications to it.  For a library, complete source code means
++all the source code for all modules it contains, plus any associated
++interface definition files, plus the scripts used to control compilation
++and installation of the library.
++
++  Activities other than copying, distribution and modification are not
++covered by this License; they are outside its scope.  The act of
++running a program using the Library is not restricted, and output from
++such a program is covered only if its contents constitute a work based
++on the Library (independent of the use of the Library in a tool for
++writing it).  Whether that is true depends on what the Library does
++and what the program that uses the Library does.
++
++  1. You may copy and distribute verbatim copies of the Library's
++complete source code as you receive it, in any medium, provided that
++you conspicuously and appropriately publish on each copy an
++appropriate copyright notice and disclaimer of warranty; keep intact
++all the notices that refer to this License and to the absence of any
++warranty; and distribute a copy of this License along with the
++Library.
++
++  You may charge a fee for the physical act of transferring a copy,
++and you may at your option offer warranty protection in exchange for a
++fee.
++
++  2. You may modify your copy or copies of the Library or any portion
++of it, thus forming a work based on the Library, and copy and
++distribute such modifications or work under the terms of Section 1
++above, provided that you also meet all of these conditions:
++
++    a) The modified work must itself be a software library.
++
++    b) You must cause the files modified to carry prominent notices
++    stating that you changed the files and the date of any change.
++
++    c) You must cause the whole of the work to be licensed at no
++    charge to all third parties under the terms of this License.
++
++    d) If a facility in the modified Library refers to a function or a
++    table of data to be supplied by an application program that uses
++    the facility, other than as an argument passed when the facility
++    is invoked, then you must make a good faith effort to ensure that,
++    in the event an application does not supply such function or
++    table, the facility still operates, and performs whatever part of
++    its purpose remains meaningful.
++
++    (For example, a function in a library to compute square roots has
++    a purpose that is entirely well-defined independent of the
++    application.  Therefore, Subsection 2d requires that any
++    application-supplied function or table used by this function must
++    be optional: if the application does not supply it, the square
++    root function must still compute square roots.)
++
++These requirements apply to the modified work as a whole.  If
++identifiable sections of that work are not derived from the Library,
++and can be reasonably considered independent and separate works in
++themselves, then this License, and its terms, do not apply to those
++sections when you distribute them as separate works.  But when you
++distribute the same sections as part of a whole which is a work based
++on the Library, the distribution of the whole must be on the terms of
++this License, whose permissions for other licensees extend to the
++entire whole, and thus to each and every part regardless of who wrote
++it.
++
++Thus, it is not the intent of this section to claim rights or contest
++your rights to work written entirely by you; rather, the intent is to
++exercise the right to control the distribution of derivative or
++collective works based on the Library.
++
++In addition, mere aggregation of another work not based on the Library
++with the Library (or with a work based on the Library) on a volume of
++a storage or distribution medium does not bring the other work under
++the scope of this License.
++
++  3. You may opt to apply the terms of the ordinary GNU General Public
++License instead of this License to a given copy of the Library.  To do
++this, you must alter all the notices that refer to this License, so
++that they refer to the ordinary GNU General Public License, version 2,
++instead of to this License.  (If a newer version than version 2 of the
++ordinary GNU General Public License has appeared, then you can specify
++that version instead if you wish.)  Do not make any other change in
++these notices.
++
++  Once this change is made in a given copy, it is irreversible for
++that copy, so the ordinary GNU General Public License applies to all
++subsequent copies and derivative works made from that copy.
++
++  This option is useful when you wish to copy part of the code of
++the Library into a program that is not a library.
++
++  4. You may copy and distribute the Library (or a portion or
++derivative of it, under Section 2) in object code or executable form
++under the terms of Sections 1 and 2 above provided that you accompany
++it with the complete corresponding machine-readable source code, which
++must be distributed under the terms of Sections 1 and 2 above on a
++medium customarily used for software interchange.
++
++  If distribution of object code is made by offering access to copy
++from a designated place, then offering equivalent access to copy the
++source code from the same place satisfies the requirement to
++distribute the source code, even though third parties are not
++compelled to copy the source along with the object code.
++
++  5. A program that contains no derivative of any portion of the
++Library, but is designed to work with the Library by being compiled or
++linked with it, is called a "work that uses the Library".  Such a
++work, in isolation, is not a derivative work of the Library, and
++therefore falls outside the scope of this License.
++
++  However, linking a "work that uses the Library" with the Library
++creates an executable that is a derivative of the Library (because it
++contains portions of the Library), rather than a "work that uses the
++library".  The executable is therefore covered by this License.
++Section 6 states terms for distribution of such executables.
++
++  When a "work that uses the Library" uses material from a header file
++that is part of the Library, the object code for the work may be a
++derivative work of the Library even though the source code is not.
++Whether this is true is especially significant if the work can be
++linked without the Library, or if the work is itself a library.  The
++threshold for this to be true is not precisely defined by law.
++
++  If such an object file uses only numerical parameters, data
++structure layouts and accessors, and small macros and small inline
++functions (ten lines or less in length), then the use of the object
++file is unrestricted, regardless of whether it is legally a derivative
++work.  (Executables containing this object code plus portions of the
++Library will still fall under Section 6.)
++
++  Otherwise, if the work is a derivative of the Library, you may
++distribute the object code for the work under the terms of Section 6.
++Any executables containing that work also fall under Section 6,
++whether or not they are linked directly with the Library itself.
++
++  6. As an exception to the Sections above, you may also combine or
++link a "work that uses the Library" with the Library to produce a
++work containing portions of the Library, and distribute that work
++under terms of your choice, provided that the terms permit
++modification of the work for the customer's own use and reverse
++engineering for debugging such modifications.
++
++  You must give prominent notice with each copy of the work that the
++Library is used in it and that the Library and its use are covered by
++this License.  You must supply a copy of this License.  If the work
++during execution displays copyright notices, you must include the
++copyright notice for the Library among them, as well as a reference
++directing the user to the copy of this License.  Also, you must do one
++of these things:
++
++    a) Accompany the work with the complete corresponding
++    machine-readable source code for the Library including whatever
++    changes were used in the work (which must be distributed under
++    Sections 1 and 2 above); and, if the work is an executable linked
++    with the Library, with the complete machine-readable "work that
++    uses the Library", as object code and/or source code, so that the
++    user can modify the Library and then relink to produce a modified
++    executable containing the modified Library.  (It is understood
++    that the user who changes the contents of definitions files in the
++    Library will not necessarily be able to recompile the application
++    to use the modified definitions.)
++
++    b) Use a suitable shared library mechanism for linking with the
++    Library.  A suitable mechanism is one that (1) uses at run time a
++    copy of the library already present on the user's computer system,
++    rather than copying library functions into the executable, and (2)
++    will operate properly with a modified version of the library, if
++    the user installs one, as long as the modified version is
++    interface-compatible with the version that the work was made with.
++
++    c) Accompany the work with a written offer, valid for at
++    least three years, to give the same user the materials
++    specified in Subsection 6a, above, for a charge no more
++    than the cost of performing this distribution.
++
++    d) If distribution of the work is made by offering access to copy
++    from a designated place, offer equivalent access to copy the above
++    specified materials from the same place.
++
++    e) Verify that the user has already received a copy of these
++    materials or that you have already sent this user a copy.
++
++  For an executable, the required form of the "work that uses the
++Library" must include any data and utility programs needed for
++reproducing the executable from it.  However, as a special exception,
++the materials to be distributed need not include anything that is
++normally distributed (in either source or binary form) with the major
++components (compiler, kernel, and so on) of the operating system on
++which the executable runs, unless that component itself accompanies
++the executable.
++
++  It may happen that this requirement contradicts the license
++restrictions of other proprietary libraries that do not normally
++accompany the operating system.  Such a contradiction means you cannot
++use both them and the Library together in an executable that you
++distribute.
++
++  7. You may place library facilities that are a work based on the
++Library side-by-side in a single library together with other library
++facilities not covered by this License, and distribute such a combined
++library, provided that the separate distribution of the work based on
++the Library and of the other library facilities is otherwise
++permitted, and provided that you do these two things:
++
++    a) Accompany the combined library with a copy of the same work
++    based on the Library, uncombined with any other library
++    facilities.  This must be distributed under the terms of the
++    Sections above.
++
++    b) Give prominent notice with the combined library of the fact
++    that part of it is a work based on the Library, and explaining
++    where to find the accompanying uncombined form of the same work.
++
++  8. You may not copy, modify, sublicense, link with, or distribute
++the Library except as expressly provided under this License.  Any
++attempt otherwise to copy, modify, sublicense, link with, or
++distribute the Library is void, and will automatically terminate your
++rights under this License.  However, parties who have received copies,
++or rights, from you under this License will not have their licenses
++terminated so long as such parties remain in full compliance.
++
++  9. You are not required to accept this License, since you have not
++signed it.  However, nothing else grants you permission to modify or
++distribute the Library or its derivative works.  These actions are
++prohibited by law if you do not accept this License.  Therefore, by
++modifying or distributing the Library (or any work based on the
++Library), you indicate your acceptance of this License to do so, and
++all its terms and conditions for copying, distributing or modifying
++the Library or works based on it.
++
++  10. Each time you redistribute the Library (or any work based on the
++Library), the recipient automatically receives a license from the
++original licensor to copy, distribute, link with or modify the Library
++subject to these terms and conditions.  You may not impose any further
++restrictions on the recipients' exercise of the rights granted herein.
++You are not responsible for enforcing compliance by third parties with
++this License.
++
++  11. If, as a consequence of a court judgment or allegation of patent
++infringement or for any other reason (not limited to patent issues),
++conditions are imposed on you (whether by court order, agreement or
++otherwise) that contradict the conditions of this License, they do not
++excuse you from the conditions of this License.  If you cannot
++distribute so as to satisfy simultaneously your obligations under this
++License and any other pertinent obligations, then as a consequence you
++may not distribute the Library at all.  For example, if a patent
++license would not permit royalty-free redistribution of the Library by
++all those who receive copies directly or indirectly through you, then
++the only way you could satisfy both it and this License would be to
++refrain entirely from distribution of the Library.
++
++If any portion of this section is held invalid or unenforceable under any
++particular circumstance, the balance of the section is intended to apply,
++and the section as a whole is intended to apply in other circumstances.
++
++It is not the purpose of this section to induce you to infringe any
++patents or other property right claims or to contest validity of any
++such claims; this section has the sole purpose of protecting the
++integrity of the free software distribution system which is
++implemented by public license practices.  Many people have made
++generous contributions to the wide range of software distributed
++through that system in reliance on consistent application of that
++system; it is up to the author/donor to decide if he or she is willing
++to distribute software through any other system and a licensee cannot
++impose that choice.
++
++This section is intended to make thoroughly clear what is believed to
++be a consequence of the rest of this License.
++
++  12. If the distribution and/or use of the Library is restricted in
++certain countries either by patents or by copyrighted interfaces, the
++original copyright holder who places the Library under this License may add
++an explicit geographical distribution limitation excluding those countries,
++so that distribution is permitted only in or among countries not thus
++excluded.  In such case, this License incorporates the limitation as if
++written in the body of this License.
++
++  13. The Free Software Foundation may publish revised and/or new
++versions of the Lesser General Public License from time to time.
++Such new versions will be similar in spirit to the present version,
++but may differ in detail to address new problems or concerns.
++
++Each version is given a distinguishing version number.  If the Library
++specifies a version number of this License which applies to it and
++"any later version", you have the option of following the terms and
++conditions either of that version or of any later version published by
++the Free Software Foundation.  If the Library does not specify a
++license version number, you may choose any version ever published by
++the Free Software Foundation.
++
++  14. If you wish to incorporate parts of the Library into other free
++programs whose distribution conditions are incompatible with these,
++write to the author to ask for permission.  For software which is
++copyrighted by the Free Software Foundation, write to the Free
++Software Foundation; we sometimes make exceptions for this.  Our
++decision will be guided by the two goals of preserving the free status
++of all derivatives of our free software and of promoting the sharing
++and reuse of software generally.
++
++                            NO WARRANTY
++
++  15. BECAUSE THE LIBRARY IS LICENSED FREE OF CHARGE, THERE IS NO
++WARRANTY FOR THE LIBRARY, TO THE EXTENT PERMITTED BY APPLICABLE LAW.
++EXCEPT WHEN OTHERWISE STATED IN WRITING THE COPYRIGHT HOLDERS AND/OR
++OTHER PARTIES PROVIDE THE LIBRARY "AS IS" WITHOUT WARRANTY OF ANY
++KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, THE
++IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
++PURPOSE.  THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE
++LIBRARY IS WITH YOU.  SHOULD THE LIBRARY PROVE DEFECTIVE, YOU ASSUME
++THE COST OF ALL NECESSARY SERVICING, REPAIR OR CORRECTION.
++
++  16. IN NO EVENT UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN
++WRITING WILL ANY COPYRIGHT HOLDER, OR ANY OTHER PARTY WHO MAY MODIFY
++AND/OR REDISTRIBUTE THE LIBRARY AS PERMITTED ABOVE, BE LIABLE TO YOU
++FOR DAMAGES, INCLUDING ANY GENERAL, SPECIAL, INCIDENTAL OR
++CONSEQUENTIAL DAMAGES ARISING OUT OF THE USE OR INABILITY TO USE THE
++LIBRARY (INCLUDING BUT NOT LIMITED TO LOSS OF DATA OR DATA BEING
++RENDERED INACCURATE OR LOSSES SUSTAINED BY YOU OR THIRD PARTIES OR A
++FAILURE OF THE LIBRARY TO OPERATE WITH ANY OTHER SOFTWARE), EVEN IF
++SUCH HOLDER OR OTHER PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH
++DAMAGES.
++
++                     END OF TERMS AND CONDITIONS
++
++           How to Apply These Terms to Your New Libraries
++
++  If you develop a new library, and you want it to be of the greatest
++possible use to the public, we recommend making it free software that
++everyone can redistribute and change.  You can do so by permitting
++redistribution under these terms (or, alternatively, under the terms of the
++ordinary General Public License).
++
++  To apply these terms, attach the following notices to the library.  It is
++safest to attach them to the start of each source file to most effectively
++convey the exclusion of warranty; and each file should have at least the
++"copyright" line and a pointer to where the full notice is found.
++
++    <one line to give the library's name and a brief idea of what it does.>
++    Copyright (C) <year>  <name of author>
++
++    This library is free software; you can redistribute it and/or
++    modify it under the terms of the GNU Lesser General Public
++    License as published by the Free Software Foundation; either
++    version 2.1 of the License, or (at your option) any later version.
++
++    This library is distributed in the hope that it will be useful,
++    but WITHOUT ANY WARRANTY; without even the implied warranty of
++    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
++    Lesser General Public License for more details.
++
++    You should have received a copy of the GNU Lesser General Public
++    License along with this library; if not, write to the Free Software
++    Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
++
++Also add information on how to contact you by electronic and paper mail.
++
++You should also get your employer (if you work as a programmer) or your
++school, if any, to sign a "copyright disclaimer" for the library, if
++necessary.  Here is a sample; alter the names:
++
++  Yoyodyne, Inc., hereby disclaims all copyright interest in the
++  library `Frob' (a library for tweaking knobs) written by James Random Hacker.
++
++  <signature of Ty Coon>, 1 April 1990
++  Ty Coon, President of Vice
++
++That's all there is to it!
+diff --git a/native/ltff/NOTICE.txt b/native/ltff/NOTICE.txt
+new file mode 100644
+index 0000000..4e3fd41
+--- /dev/null
++++ b/native/ltff/NOTICE.txt
+@@ -0,0 +1 @@
++This software uses FFmpeg 7.1.3 (https://ffmpeg.org), licensed under the GNU Lesser General Public License version 2.1 or later. The unmodified upstream source, build scripts, JNI wrapper and instructions to replace the shared library are supplied in the companion source archive. See COPYING.LGPLv2.1. FFmpeg is used only for local analysis when explicitly enabled.
+diff --git a/native/ltff/buildff.sh b/native/ltff/buildff.sh
+new file mode 100644
+index 0000000..5fdeb74
+--- /dev/null
++++ b/native/ltff/buildff.sh
+@@ -0,0 +1,14 @@
++#!/bin/bash
++set -eu
++root=$PWD
++target=${1:-arm64}
++mkdir -p "ff-$target"
++cd "ff-$target"
++flags=(--disable-x86asm)
++if [ "$target" = arm64 ];then
++ bin="${ANDROID_NDK_HOME:-$root/android-ndk-r27d}/toolchains/llvm/prebuilt/linux-x86_64/bin"
++ export PATH="$bin:$PATH"
++ flags=(--arch=aarch64 --target-os=android --enable-cross-compile --cc=aarch64-linux-android24-clang --ar=llvm-ar --nm=llvm-nm --ranlib=llvm-ranlib --strip=llvm-strip)
++fi
++../ffmpeg-7.1.3/configure "${flags[@]}" --disable-everything --disable-autodetect --disable-programs --disable-doc --disable-avdevice --disable-avfilter --disable-swscale --disable-postproc --disable-network --disable-debug --enable-pic --enable-small --enable-protocol=file --enable-demuxer=mov --enable-decoder=aac,mp3float --enable-parser=aac,mpegaudio
++make -j5
+diff --git a/native/ltff/link.sh b/native/ltff/link.sh
+new file mode 100644
+index 0000000..125632c
+--- /dev/null
++++ b/native/ltff/link.sh
+@@ -0,0 +1,10 @@
++#!/bin/bash
++set -eu
++target=${1:-arm64}
++ndk="${ANDROID_NDK_HOME:-$PWD/android-ndk-r27d}/toolchains/llvm/prebuilt/linux-x86_64"
++mkdir -p jni
++cp "$ndk/sysroot/usr/include/jni.h" jni/
++cc=gcc
++if [ "$target" = arm64 ];then cc="$ndk/bin/aarch64-linux-android24-clang"; fi
++"$cc" -O3 -fPIC -shared -I jni -I ff-$target -I ffmpeg-7.1.3 ltff.c -Wl,-soname,libltff.so -Wl,--exclude-libs,ALL -Wl,-z,max-page-size=16384 -Wl,--no-undefined -Wl,--start-group ff-$target/lib*/*.a -Wl,--end-group -lm -o ff-$target/libltff.so
++if [ "$target" = arm64 ];then "$ndk/bin/llvm-strip" ff-arm64/libltff.so;fi
+diff --git a/native/ltff/ltff.c b/native/ltff/ltff.c
+new file mode 100644
+index 0000000..6273809
+--- /dev/null
++++ b/native/ltff/ltff.c
+@@ -0,0 +1,98 @@
++#include <jni.h>
++#include <libavformat/avformat.h>
++#include <libavcodec/avcodec.h>
++#include <libswresample/swresample.h>
++#include <libavutil/mem.h>
++
++#define RATE 16000
++#define MAX_SAMPLES (RATE * 3600)
++typedef struct {
++    SwrContext *swr;
++    float *samples;
++    int count, capacity;
++} Pcm;
++
++static int convert(Pcm *p, AVFrame *frame) {
++    if (!p->swr) {
++        if (!frame) return 0;
++        AVChannelLayout mono = AV_CHANNEL_LAYOUT_MONO;
++        if (swr_alloc_set_opts2(&p->swr, &mono, AV_SAMPLE_FMT_FLT, RATE,
++            &frame->ch_layout, frame->format, frame->sample_rate, 0, NULL) < 0 ||
++            swr_init(p->swr) < 0) return -1;
++    }
++    int n = frame ? frame->nb_samples : 0;
++    int room = swr_get_out_samples(p->swr,n);
++    if (room < 0 || room > MAX_SAMPLES - p->count) return -1;
++    if (p->capacity < p->count + room) {
++        p->capacity = FFMIN(MAX_SAMPLES, p->count + room + RATE * 60);
++        float *tmp = av_realloc_array(p->samples,p->capacity,sizeof(float));
++        if (!tmp) return -1;
++        p->samples = tmp;
++    }
++    if (!room) return 0;
++    uint8_t *dst = (uint8_t *)(p->samples + p->count);
++    int got = swr_convert(p->swr, &dst, room,
++        frame ? (const uint8_t **)frame->extended_data : NULL, n);
++    if (got >= 0) p->count += got;
++    return got;
++}
++
++JNIEXPORT jfloatArray JNICALL
++Java_com_doublesymmetry_trackplayer_service_LessonFFmpeg_decode(JNIEnv *env, jobject self, jstring path) {
++    jfloatArray result = NULL;
++    jmethodID progress = (*env)->GetMethodID(env, (*env)->GetObjectClass(env,self), "progress","(I)V");
++    if (!progress) return NULL;
++    const char *file = (*env)->GetStringUTFChars(env,path,NULL);
++    if (!file) return NULL;
++    AVFormatContext *fmt = NULL;
++    AVCodecContext *decoder = NULL;
++    AVPacket *packet = av_packet_alloc();
++    AVFrame *frame = av_frame_alloc();
++    Pcm pcm = {0};
++    if (!packet || !frame || file[0] != '/' ||
++        avformat_open_input(&fmt,file,av_find_input_format("mov"),NULL)<0 ||
++        avformat_find_stream_info(fmt,NULL)<0) goto done;
++    const AVCodec *codec = NULL;
++    int stream = av_find_best_stream(fmt,AVMEDIA_TYPE_AUDIO,-1,-1,&codec,0);
++    if (stream < 0 || !codec || (codec->id != AV_CODEC_ID_AAC && codec->id != AV_CODEC_ID_MP3)) goto done;
++    decoder = avcodec_alloc_context3(codec);
++    if (!decoder || avcodec_parameters_to_context(decoder,fmt->streams[stream]->codecpar)<0 ||
++        avcodec_open2(decoder,codec,NULL)<0) goto done;
++    for (unsigned i=0;;i++) {
++        if (!(i % 32)) {
++            int percent = fmt->duration > 0 ? FFMIN(99, (int64_t)pcm.count*100*AV_TIME_BASE/RATE/fmt->duration) : -1;
++            (*env)->CallVoidMethod(env,self,progress,percent);
++            if ((*env)->ExceptionCheck(env)) goto done;
++        }
++        int status = av_read_frame(fmt,packet);
++        if (status < 0 && status != AVERROR_EOF) goto done;
++        if (status >= 0 && packet->stream_index != stream) {
++            av_packet_unref(packet);
++            continue;
++        }
++        int sent = avcodec_send_packet(decoder,status<0 ? NULL : packet);
++        av_packet_unref(packet);
++        if (sent < 0) goto done;
++        int r;
++        while ((r=avcodec_receive_frame(decoder,frame)) >= 0) {
++            if (convert(&pcm,frame)<0) goto done;
++            av_frame_unref(frame);
++        }
++        if (r != AVERROR(EAGAIN) && r != AVERROR_EOF) goto done;
++        if (status < 0) break;
++    }
++    int rest;
++    do { rest = convert(&pcm,NULL); } while (rest > 0);
++    if (rest < 0 || !pcm.count) goto done;
++    result=(*env)->NewFloatArray(env,pcm.count);
++    if (result) (*env)->SetFloatArrayRegion(env,result,0,pcm.count,pcm.samples);
++done:
++    av_free(pcm.samples);
++    swr_free(&pcm.swr);
++    av_frame_free(&frame);
++    av_packet_free(&packet);
++    avcodec_free_context(&decoder);
++    avformat_close_input(&fmt);
++    (*env)->ReleaseStringUTFChars(env,path,file);
++    return result;
++}
+diff --git a/patches/react-native-track-player+5.0.0-alpha0.patch b/patches/react-native-track-player+5.0.0-alpha0.patch
+index bb77065..55aa638 100644
+--- a/patches/react-native-track-player+5.0.0-alpha0.patch
++++ b/patches/react-native-track-player+5.0.0-alpha0.patch
+@@ -103,10 +103,10 @@ index b495b5a..e647fe4 100644
+              player.destroy()
+ diff --git a/node_modules/react-native-track-player/android/src/main/java/com/doublesymmetry/trackplayer/service/SilencePauseController.kt b/node_modules/react-native-track-player/android/src/main/java/com/doublesymmetry/trackplayer/service/SilencePauseController.kt
+ new file mode 100644
+-index 0000000..3d4d6f7
++index 0000000..67109a5
+ --- /dev/null
+ +++ b/node_modules/react-native-track-player/android/src/main/java/com/doublesymmetry/trackplayer/service/SilencePauseController.kt
+-@@ -0,0 +1,315 @@
++@@ -0,0 +1,363 @@
+ +package com.doublesymmetry.trackplayer.service
+ +
+ +import android.content.Context
+@@ -202,16 +202,25 @@ index 0000000..3d4d6f7
+ +        nextIndex = stops.indexOfFirst { it > position + 25 }.let { if (it < 0) stops.size else it }
+ +    }
+ +
+-+    private fun cacheFile(source: Uri): File {
+++    private fun cacheFile(source: Uri, ffmpeg: Boolean): File {
+ +        val local = if (source.scheme == "file") source.path?.let { File(it) } else null
+-+        val identity = "ort-speakers-v2|$source|" + (local?.let { "${it.length()}:${it.lastModified()}" } ?: "")
+++        val version = if (ffmpeg) "ort-speakers-ffmpeg-v2" else "ort-speakers-v3"
+++        val identity = "$version|$source|" + (local?.let { "${it.length()}:${it.lastModified()}" } ?: "")
+ +        val key = java.security.MessageDigest.getInstance("SHA-256")
+ +            .digest(identity.toByteArray()).joinToString("") { "%02x".format(it) }
+ +        return File(context.filesDir, "speaker-pauses/$key.txt")
+ +    }
+ +
+-+    private suspend fun analyze(source: Uri, report: (String) -> Unit): List<Long> = withContext(Dispatchers.IO) {
+-+        val file = cacheFile(source)
+++    private class Timing {
+++        var decodeStart = 0L
+++        var decodeMs = 0L
+++        var modelMs = 0L
+++        fun summary() = if (decodeStart == 0L) "cached" else
+++            java.lang.String.format(java.util.Locale.ROOT, "decode %.1fs • detection %.1fs", decodeMs/1000.0, modelMs/1000.0)
+++    }
+++
+++    private suspend fun analyze(source: Uri, ffmpeg: Boolean, timing: Timing, report: (String) -> Unit): List<Long> = withContext(Dispatchers.IO) {
+++        val file = cacheFile(source, ffmpeg)
+ +        if (file.exists()) {
+ +            try {
+ +                return@withContext file.readLines().filter { it.isNotBlank() }.map { it.toLong() }
+@@ -219,10 +228,13 @@ index 0000000..3d4d6f7
+ +                // Rebuild an invalid cache.
+ +            }
+ +        }
+-+        val audio = decodeAudio(context, source, report)
+++        val audio = decodeAudio(context, source, ffmpeg, { timing.decodeStart = android.os.SystemClock.elapsedRealtime() }, report)
+++        val decoded = android.os.SystemClock.elapsedRealtime()
+++        timing.decodeMs = decoded - timing.decodeStart
+ +        require(audio.isNotEmpty()) { "Empty audio track" }
+ +        report("Loading speaker models")
+ +        val result = SpeakerPauseDetector(context, report).detect(audio)
+++        timing.modelMs = android.os.SystemClock.elapsedRealtime() - decoded
+ +        file.parentFile?.mkdirs()
+ +        val temp = File(file.parentFile, file.name + ".tmp")
+ +        temp.writeText(result.joinToString("\n"))
+@@ -237,9 +249,12 @@ index 0000000..3d4d6f7
+ +            uri = source
+ +        }
+ +        if (prepared) return false
+-+        val cached = cache[source.toString()]
+++        val ffmpeg = File(context.filesDir, "analysis-ffmpeg.enabled").exists()
+++        val label = if (ffmpeg) "FFmpeg" else "Android"
+++        val key = "$label|$source"
+++        val cached = cache[key]
+ +        if (cached != null) {
+-+            progress.text = "Ready • ${cached.size} stops"
+++            progress.text = "${cached.size} stops • $label • cached"
+ +            stops = cached
+ +            prepared = true
+ +            arm(player.currentPosition)
+@@ -249,11 +264,12 @@ index 0000000..3d4d6f7
+ +        if (wantsPlay && !player.playWhenReady) resumeAfterAnalysis = true
+ +        if (analysis != null) return wantsPlay && !player.playWhenReady
+ +        // Enabling mid-lesson analyzes in the background, never pausing playback.
+++        val timing = Timing()
+ +        val jobProgress = progress
+ +        jobProgress.text = "Looking for saved stops"
+ +        analysis = scope.launch {
+ +            val found = try {
+-+                analyze(source) { jobProgress.text = it }
+++                analyze(source, ffmpeg, timing) { jobProgress.text = it }
+ +            } catch (cancelled: CancellationException) {
+ +                throw cancelled
+ +            } catch (error: Exception) {
+@@ -261,10 +277,10 @@ index 0000000..3d4d6f7
+ +                null
+ +            }
+ +            if (!enabled || uri != source) return@launch
+-+            if (found != null) cache[source.toString()] = found
+++            if (found != null) cache[key] = found
+ +            stops = found ?: emptyList()
+ +            progress.text = if (found == null) "Analysis failed during ${jobProgress.text} • normal playback"
+-+                else "Ready • ${stops.size} stops"
+++                else "${stops.size} stops • $label • ${timing.summary()}"
+ +            prepared = true
+ +            analysis = null
+ +            arm(player.currentPosition)
+@@ -293,7 +309,7 @@ index 0000000..3d4d6f7
+ +    }
+ +}
+ +
+-+private suspend fun decodeAudio(context: Context, uri: Uri, report: (String) -> Unit): FloatArray {
+++private suspend fun decodeAudio(context: Context, uri: Uri, ffmpeg: Boolean, starting: () -> Unit, report: (String) -> Unit): FloatArray {
+ +    val temporary = if (uri.scheme == "http" || uri.scheme == "https") File.createTempFile("lt-analysis-", ".audio", context.cacheDir) else null
+ +    val extractor = MediaExtractor()
+ +    var decoder: MediaCodec? = null
+@@ -320,12 +336,34 @@ index 0000000..3d4d6f7
+ +                }
+ +                require(total < 0 || received == total.toLong()) { "Incomplete lesson" }
+ +            }
+-+            report("Opening downloaded lesson")
+-+            extractor.setDataSource(temporary.absolutePath)
+-+        } else {
+-+            report("Opening saved lesson")
+-+            extractor.setDataSource(context, uri, null)
+ +        }
+++        starting()
+++        if (ffmpeg) {
+++            report("Decoding with FFmpeg")
+++            val input = temporary ?: if (uri.scheme == "file") File(requireNotNull(uri.path)) else {
+++                val copy = File.createTempFile("lt-content-", ".audio", context.cacheDir)
+++                try {
+++                    requireNotNull(context.contentResolver.openInputStream(uri)).use { stream ->
+++                        copy.outputStream().use { stream.copyTo(it) }
+++                    }
+++                } catch (e: Exception) {
+++                    copy.delete()
+++                    throw e
+++                }
+++                copy
+++            }
+++            try {
+++                return LessonFFmpeg(currentCoroutineContext().job, report).decode(input.absolutePath)
+++                    ?: error("FFmpeg could not decode this lesson")
+++            } catch (e: LinkageError) {
+++                throw IllegalStateException("FFmpeg unavailable", e)
+++            } finally {
+++                if (temporary == null && uri.scheme != "file") input.delete()
+++            }
+++        }
+++        report("Opening lesson with Android")
+++        if (temporary != null) extractor.setDataSource(temporary.absolutePath)
+++        else extractor.setDataSource(context, uri, null)
+ +        val track = (0 until extractor.trackCount).firstOrNull {
+ +            extractor.getTrackFormat(it).getString(MediaFormat.KEY_MIME)?.startsWith("audio/") == true
+ +        } ?: error("No audio track")
+@@ -422,12 +460,22 @@ index 0000000..3d4d6f7
+ +        temporary?.delete()
+ +    }
+ +}
+++
+++internal class LessonFFmpeg(private val job: Job, private val report: (String) -> Unit) {
+++    init { System.loadLibrary("ltff") }
+++    external fun decode(path: String): FloatArray?
+++    @Suppress("unused") // Called from the decoder on this job's IO thread.
+++    fun progress(percent: Int) {
+++        job.ensureActive()
+++        report(if (percent < 0) "Decoding with FFmpeg" else "Decoding with FFmpeg $percent%")
+++    }
+++}
+ diff --git a/node_modules/react-native-track-player/android/src/main/java/com/doublesymmetry/trackplayer/service/SpeakerPauseDetector.kt b/node_modules/react-native-track-player/android/src/main/java/com/doublesymmetry/trackplayer/service/SpeakerPauseDetector.kt
+ new file mode 100644
+-index 0000000..5314285
++index 0000000..3579761
+ --- /dev/null
+ +++ b/node_modules/react-native-track-player/android/src/main/java/com/doublesymmetry/trackplayer/service/SpeakerPauseDetector.kt
+-@@ -0,0 +1,242 @@
++@@ -0,0 +1,269 @@
+ +package com.doublesymmetry.trackplayer.service
+ +
+ +import ai.onnxruntime.OnnxTensor
+@@ -637,6 +685,33 @@ index 0000000..5314285
+ +        val candidates=mutableListOf<Candidate>()
+ +        for((p,c) in segments.zipWithNext()) if(p.speaker==teacher && c.speaker!=teacher && c.start>=p.end)
+ +            candidates.add(Candidate(min(p.end+3200,(p.end+c.start)/2),c.start))
+++        // Very short turns may have no usable speaker embedding. Only infer
+++        // a student after an identified teacher and a measured half-second gap.
+++        // Never override a recognized speaker in an overlapping window.
+++        val unknown = BooleanArray(n)
+++        for (w in windows) {
+++            for ((i, mask) in w.mask.withIndex()) {
+++                val slot = when (mask) { 1 -> 0; 2 -> 1; 4 -> 2; else -> continue }
+++                if (w.nodes[slot] >= 0) continue
+++                val frame = ((w.start+i*step).toDouble()/step).roundToInt()
+++                if (frame < n && votes[0][frame] == 0f && votes[1][frame] == 0f)
+++                    unknown[frame] = true
+++            }
+++        }
+++        for ((a,b) in ranges(unknown)) {
+++            if ((b-a)*step < fs*12/100) continue // ignore isolated segmentation noise
+++            val onset = center+a*step-step/2
+++            val prior = segments.lastOrNull { it.start < onset } ?: continue
+++            if (prior.speaker != teacher || prior.end >= onset || onset >= audio.size) continue
+++            if (candidates.any { abs(it.onset-onset) < fs/4 }) continue
+++            val stop = min(prior.end+3200, (prior.end+onset)/2)
+++            var lo = stop
+++            var hi = stop
+++            while (lo > max(0, prior.end-fs/10) && abs(audio[lo-1]) < .01f) lo--
+++            while (hi < min(audio.size, onset+fs/10) && abs(audio[hi]) < .01f) hi++
+++            if (hi-lo >= fs/2 && min(stop-lo, hi-stop) >= fs/20 && hi >= onset-fs/10)
+++                candidates.add(Candidate(stop, onset))
+++        }
+ +        val profiles=Array(2){mutableListOf<FloatArray>()}
+ +        for((index,s) in segments.withIndex()) {
+ +            report("Building voice profiles • ${index+1} of ${segments.size}")
+diff --git a/plugins/withSpeakerModels.js b/plugins/withSpeakerModels.js
+index 4c769a1..a8fedc5 100644
+--- a/plugins/withSpeakerModels.js
++++ b/plugins/withSpeakerModels.js
+@@ -4,6 +4,20 @@ const path = require("node:path");
+ 
+ module.exports = function withSpeakerModels(config) {
+   return withDangerousMod(config, ["android", async (config) => {
++    const project = config.modRequest.projectRoot;
++    const main = path.join(config.modRequest.platformProjectRoot, "app/src/main");
++    const ff = path.join(project, "native/ltff");
++    const library = path.join(ff, "ff-arm64/libltff.so");
++    if (fs.existsSync(library)) {
++      const libs = path.join(main, "jniLibs/arm64-v8a");
++      const notices = path.join(main, "assets/ffmpeg");
++      fs.mkdirSync(libs, { recursive: true });
++      fs.mkdirSync(notices, { recursive: true });
++      fs.copyFileSync(library, path.join(libs, "libltff.so"));
++      for (const file of ["NOTICE.txt", "COPYING.LGPLv2.1"]) {
++        fs.copyFileSync(path.join(ff, file), path.join(notices, file));
++      }
++    }
+     const source = path.join(config.modRequest.projectRoot, "speaker-models");
+     const target = path.join(config.modRequest.platformProjectRoot, "app/src/main/assets/speaker-models");
+     for (const model of ["embedding.onnx", "segmentation.onnx"]) {
+diff --git a/src/components/settings/SettingsScreen.tsx b/src/components/settings/SettingsScreen.tsx
+index ee7b822..6471f3d 100644
+--- a/src/components/settings/SettingsScreen.tsx
++++ b/src/components/settings/SettingsScreen.tsx
+@@ -1,7 +1,11 @@
+ import { FontAwesome5 } from "@expo/vector-icons";
++import { nativeApplicationVersion, nativeBuildVersion } from "expo-application";
++import { File, Paths } from "expo-file-system";
+ import React from "react";
+ import {
+   ActivityIndicator,
++  Alert,
++  Platform,
+   Pressable,
+   ScrollView,
+   StyleSheet,
+@@ -35,7 +39,24 @@ type NullableSettingsState = {
+ const settingsLoaded = (s: NullableSettingsState): s is SettingsState =>
+   Object.values(s).every((v) => v !== null);
+ 
++// The player service can read this preference even when React is suspended.
++const decoderFlag = () => new File(Paths.document, "analysis-ffmpeg.enabled");
++
+ const SettingsScreen = () => {
++  const [ffmpeg, setFFmpeg] = React.useState(
++    () => Platform.OS === "android" && decoderFlag().exists
++  );
++  const toggleDecoder = () => {
++    try {
++      const flag = decoderFlag();
++      if (flag.exists) flag.delete();
++      else flag.create();
++      setFFmpeg(flag.exists);
++    } catch {
++      Alert.alert("Could not save the decoder setting.");
++    }
++  };
++
+   const [
+     autoDeleteFinished,
+     streamQuality,
+@@ -101,7 +122,15 @@ const SettingsScreen = () => {
+           );
+         }}
+             />
+-            <SettingRow
++            {Platform.OS === "android" && (
++        <SettingRow
++          title="Use FFmpeg for auto-pause"
++          description="Decode lesson audio in software for analysis. Turn auto-pause off and back on to apply this to the current lesson. Normal playback stays the same."
++          accessory={<Checkbox checked={ffmpeg} />}
++          onPress={toggleDecoder}
++        />
++      )}
++      <SettingRow
+         title="Streaming quality"
+         description={
+           "When streaming lessons directly from the server, should we use " +
+@@ -150,6 +179,11 @@ const SettingsScreen = () => {
+           await deleteMetricsToken();
+         }}
+       />
++      {nativeApplicationVersion && nativeBuildVersion && (
++        <Text style={styles.version}>
++          Version {nativeApplicationVersion} (build {nativeBuildVersion})
++        </Text>
++      )}
+     </ScrollView>
+   );
+ };
+@@ -181,6 +215,12 @@ const SettingRow = ({
+ );
+ 
+ const styles = StyleSheet.create({
++  version: {
++    marginTop: 20,
++    textAlign: "center",
++    color: "#666",
++    fontSize: 13,
++  },
+   body: {
+     flex: 1,
+     backgroundColor: "#fff",

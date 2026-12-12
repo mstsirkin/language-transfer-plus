@@ -1,0 +1,82 @@
+﻿ID,Spanish lesson,Position (mm:ss.sss),Stop (ms),Detection rule,Manual verdict,Listening notes
+1,2,07:44.312,464312,turn,Reject,Teacher pauses in an explanation about guessing vocabulary and then continues himself.
+2,9,00:37.634,37634,turn,Clean prompt,Student translates the wish to know.
+3,9,00:42.865,42865,turn,Clean prompt,Student gives the negative first-person form.
+4,9,00:50.324,50324,turn,Clean prompt,Third-person or formal version of wanting to know.
+5,9,00:58.728,58728,turn,Clean prompt,Negative third-person version.
+6,9,01:02.491,62491,turn,Clean prompt,Question about why he does not want to know.
+7,9,01:06.693,66693,turn,Clean prompt,Student starts the longer sentence about wanting to know why.
+8,9,01:36.183,96183,gap,Clean prompt,Student begins the conditional translation.
+9,9,01:39.413,99413,turn,Reject,Student has already begun the conditional and continues it across this stop.
+10,9,01:50.213,110213,turn,Clean prompt,First piece of a longer translation exercise.
+11,9,01:56.350,116350,turn,Correction and retry,Student repeats the phrase after a pronunciation correction. No new question.
+12,9,02:02.481,122481,turn,Clean prompt,Student supplies the invitation clause.
+13,9,02:16.825,136825,turn,Clean prompt,Student supplies the noun for imagination.
+14,9,02:23.406,143406,turn,Clean prompt,Negative sentence about imagining something.
+15,9,02:56.718,176718,turn,Clean prompt,First part of the divided sentence.
+16,9,03:00.356,180356,gap,Clean prompt,Single-word conditional connector.
+17,9,03:04.311,184311,turn,Clean prompt,Student translates wanting to come.
+18,9,03:09.036,189036,turn,Clean prompt,Destination phrase.
+19,9,03:13.340,193340,turn,Clean prompt,Purpose phrase about visiting the speaker.
+20,9,03:17.881,197881,turn,Reject,Teacher approves the answer and continues explaining the preposition.
+21,9,03:46.094,226094,turn,Clean prompt,Opening clause about wanting to know.
+22,9,03:49.193,229193,turn,Correction and retry,Student repeats the opening phrase after the teacher models pronunciation. No new question.
+23,9,03:51.089,231089,turn,Clean prompt,Question-word translation.
+24,9,03:54.515,234515,turn,Clean prompt,Negative clause about what she wants.
+25,9,03:58.514,238514,turn,Clean prompt,Movement and destination phrase.
+26,9,04:02.648,242648,turn,Clean prompt,Purpose phrase about visiting the speaker.
+27,9,04:56.176,296176,turn,Clean prompt,"Student translates the invitation into English, initially choosing the wrong pronoun."
+28,9,05:00.228,300228,turn,Reject,Student already started reacting to the pronoun correction before the stop.
+29,9,05:15.028,315028,turn,Clean prompt,Contrast connector translated into English.
+30,9,05:20.324,320324,turn,Clean prompt,English translation of postponing an invitation.
+31,9,05:30.635,330635,turn,Clean prompt,English translation about starting now.
+32,9,05:37.649,337649,turn,Clean prompt,Teacher repeats the prompt for a missing object and the student retries.
+33,9,05:44.843,344843,turn,Clean prompt,Student works out the subject of the verb.
+34,9,05:57.095,357095,turn,Clean prompt,English translation about informing the speaker.
+35,9,06:14.719,374719,gap,Clean prompt,Teacher requests the noun. Student first asks about its pronunciation.
+36,9,06:25.333,385333,gap,Clean prompt,Student supplies the corresponding infinitive.
+37,9,06:41.459,401459,turn,Clean prompt,Negative first-person attempt.
+38,9,07:15.580,435580,turn,Clean prompt,Student supplies the Spanish adjective.
+39,9,07:30.029,450029,gap,Clean prompt,Student supplies the infinitive for explaining.
+40,9,07:35.526,455526,turn,Clean prompt,Contrast connector and desire to explain.
+41,9,07:41.169,461169,gap,Clean prompt,Student recalls the indefinite pronoun.
+42,9,08:06.779,486779,turn,Clean prompt,Longer translation with an indirect object.
+43,9,08:36.968,516968,turn,Clean prompt,Student translates the negative opening.
+44,9,08:40.529,520529,turn,Clean prompt,Reflexive infinitive follows the prompt.
+45,9,08:45.659,525659,turn,Clean prompt,Single contrast connector.
+46,9,08:48.680,528680,turn,Clean prompt,First-person desire.
+47,9,08:51.616,531616,turn,Clean prompt,Infinitive with an indirect object.
+48,60,00:03.192,3192,turn,Clean prompt,Student recalls the verb for speaking.
+49,60,00:07.073,7073,turn,Prompt with timing issue,"Correct exchange, but the stop splits the final K sound of the English prompt."
+50,60,00:13.056,13056,gap,Clean prompt,Third-person past of speaking.
+51,60,01:05.815,65815,turn,Clean prompt,Recall of the infinitive for understanding.
+52,60,01:12.768,72768,turn,Clean prompt,Present-tense sentence about understanding.
+53,60,01:58.364,118364,turn,Clean prompt,Past-tense sentence about understanding.
+54,60,02:23.288,143288,turn,Clean prompt,Translation concerning yesterday.
+55,60,02:36.472,156472,gap,Clean prompt,Translation concerning tomorrow.
+56,60,02:53.528,173528,turn,Clean prompt,Quantity expression.
+57,60,02:57.713,177713,turn,Clean prompt,Infinitive covering waiting and hoping.
+58,60,03:56.286,236286,turn,Clean prompt,Present-tense waiting sentence.
+59,60,04:14.630,254630,turn,Clean prompt,Past-tense waiting sentence.
+60,60,04:39.453,279453,turn,Prompt with timing issue,"Correct negative eating prompt, but the stop is tight against the final T release."
+61,60,04:44.348,284348,gap,Clean prompt,Infinitive for living.
+62,60,04:48.633,288633,turn,Clean prompt,Habitual present of living.
+63,60,04:52.008,292008,turn,Clean prompt,Past form of living.
+64,60,05:35.073,335073,turn,Clean prompt,Infinitive for leaving.
+65,60,05:39.781,339781,turn,Clean prompt,Present-tense departure.
+66,60,05:49.940,349940,turn,Clean prompt,Infinitive for losing.
+67,60,05:55.035,355035,gap,Clean prompt,Present-tense loss.
+68,60,05:58.630,358630,turn,Prompt with timing issue,"Correct past-tense loss prompt, but the final T release is very close to the boundary."
+69,60,06:06.359,366359,turn,Clean prompt,Reflexive past about getting lost.
+70,60,06:20.652,380652,turn,Clean prompt,Recall of the adverb for always.
+71,60,06:25.951,385951,turn,Prompt with timing issue,"Correct habitual getting-lost prompt, but the stop catches the final consonant release."
+72,60,06:36.700,396700,turn,Reject,Teacher is still speaking after the stop. The next one-word prompt comes after it.
+73,60,06:41.256,401256,turn,Clean prompt,Negative past about getting lost.
+74,60,07:35.391,455391,turn,Clean prompt,Negative habitual departure.
+75,60,07:40.859,460859,turn,Clean prompt,Contrasting past-tense departure.
+76,60,08:03.442,483442,gap,Clean prompt,First-person past of speaking.
+77,60,08:06.475,486475,turn,Clean prompt,Third-person past of speaking.
+78,60,08:09.091,489091,turn,Clean prompt,First-person plural past of speaking.
+79,60,08:15.048,495048,turn,Prompt with timing issue,"Correct prompt, but part of the final T of the eating verb is audible after the stop."
+80,60,08:18.828,498828,turn,Clean prompt,Third-person past of eating.
+81,60,08:22.118,502118,turn,Clean prompt,First-person plural past of eating.

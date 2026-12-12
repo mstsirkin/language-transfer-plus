@@ -1,0 +1,57 @@
+diff --git a/patches/react-native-track-player+5.0.0-alpha0.patch b/patches/react-native-track-player+5.0.0-alpha0.patch
+index 55aa638..c93c740 100644
+--- a/patches/react-native-track-player+5.0.0-alpha0.patch
++++ b/patches/react-native-track-player+5.0.0-alpha0.patch
+@@ -103,7 +103,7 @@ index b495b5a..e647fe4 100644
+              player.destroy()
+ diff --git a/node_modules/react-native-track-player/android/src/main/java/com/doublesymmetry/trackplayer/service/SilencePauseController.kt b/node_modules/react-native-track-player/android/src/main/java/com/doublesymmetry/trackplayer/service/SilencePauseController.kt
+ new file mode 100644
+-index 0000000..67109a5
++index 0000000..a1a508d
+ --- /dev/null
+ +++ b/node_modules/react-native-track-player/android/src/main/java/com/doublesymmetry/trackplayer/service/SilencePauseController.kt
+ @@ -0,0 +1,363 @@
+@@ -249,7 +249,7 @@ index 0000000..67109a5
+ +            uri = source
+ +        }
+ +        if (prepared) return false
+-+        val ffmpeg = File(context.filesDir, "analysis-ffmpeg.enabled").exists()
+++        val ffmpeg = !File(context.filesDir, "analysis-android.enabled").exists()
+ +        val label = if (ffmpeg) "FFmpeg" else "Android"
+ +        val key = "$label|$source"
+ +        val cached = cache[key]
+diff --git a/src/components/settings/SettingsScreen.tsx b/src/components/settings/SettingsScreen.tsx
+index 6471f3d..563d9aa 100644
+--- a/src/components/settings/SettingsScreen.tsx
++++ b/src/components/settings/SettingsScreen.tsx
+@@ -40,18 +40,18 @@ const settingsLoaded = (s: NullableSettingsState): s is SettingsState =>
+   Object.values(s).every((v) => v !== null);
+ 
+ // The player service can read this preference even when React is suspended.
+-const decoderFlag = () => new File(Paths.document, "analysis-ffmpeg.enabled");
++const decoderFlag = () => new File(Paths.document, "analysis-android.enabled");
+ 
+ const SettingsScreen = () => {
+   const [ffmpeg, setFFmpeg] = React.useState(
+-    () => Platform.OS === "android" && decoderFlag().exists
++    () => Platform.OS === "android" && !decoderFlag().exists
+   );
+   const toggleDecoder = () => {
+     try {
+       const flag = decoderFlag();
+       if (flag.exists) flag.delete();
+       else flag.create();
+-      setFFmpeg(flag.exists);
++      setFFmpeg(!flag.exists);
+     } catch {
+       Alert.alert("Could not save the decoder setting.");
+     }
+@@ -125,7 +125,7 @@ const SettingsScreen = () => {
+             {Platform.OS === "android" && (
+         <SettingRow
+           title="Use FFmpeg for auto-pause"
+-          description="Decode lesson audio in software for analysis. Turn auto-pause off and back on to apply this to the current lesson. Normal playback stays the same."
++          description="On by default. Turn off to use the Android decoder. Turn auto-pause off and back on to apply this to the current lesson. Normal playback stays the same."
+           accessory={<Checkbox checked={ffmpeg} />}
+           onPress={toggleDecoder}
+         />
