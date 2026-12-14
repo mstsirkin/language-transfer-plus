@@ -103,8 +103,12 @@ class Lesson:
     if b+34400>known and not final:break
     gidx+=1
     d=profiles[j]
-    if d is not None and x@d>=threshold and y@d<=-threshold:emit(a+3200,b,'gap')
+    if d is not None and recover_gap(b-a,x@d,y@d,threshold):emit(a+3200,b,'gap')
   return sorted(events)
+def recover_gap(samples,before,after,threshold=.07):
+ return ((before>=threshold and after<=-threshold) or
+         (samples>=16000 and abs(before)<threshold and after<=-.35))
+
 def diff(ref,p,tol=250):
  r=sorted(ref);extra=[]
  for stop,_,_ in p:
